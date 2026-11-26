@@ -11,7 +11,7 @@ Atividade avaliativa da unidade curricular de Desenvolvimento Mobile (Flutter).
 |---|---|
 | Aluno | Matheus Henrique da Rosa |
 | Curso | Análise e Desenvolvimento de Sistemas — UniSENAI/SC, Chapecó |
-| Turma | *(preencher)* |
+| Turma | 2025 |
 | Repositório | https://github.com/matheushda-rosa/atividade-flutter-game-hub |
 | Aplicação publicada | https://matheushda-rosa.github.io/atividade-flutter-game-hub/ |
 
